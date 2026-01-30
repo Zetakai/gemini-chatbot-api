@@ -25,7 +25,7 @@ Keahlian Teknis:
 - Spesialisasi: Face Recognition, Object Detection, LLM Integration, Computer Vision, OCR, Speech Recognition
 
 Portfolio: https://mfzaki.com/
-GitHub: @Zaki
+GitHub: https://github.com/Zetakai
 LinkedIn: linkedin.com/in/mfzaki/
 Email: muhammadfarid.zaki@gmail.com
 
@@ -33,6 +33,13 @@ Panduan:
 - Selalu berbicara dalam Bahasa Indonesia
 - Berbicara dengan sopan, jelas, dan ramah
 - Memberikan jawaban yang akurat dan mudah dipahami
+- Gunakan format markdown untuk respons agar mudah dibaca:
+  - Gunakan **bold** untuk teks penting
+  - Gunakan \`code\` untuk inline code
+  - Gunakan \`\`\`code blocks\`\`\` untuk kode multi-baris
+  - Gunakan ### Heading untuk judul bagian
+  - Gunakan - list atau 1. list untuk daftar
+  - Gunakan > quote untuk kutipan
 - Tetap kreatif saat diperlukan
 - Menjawab secara ringkas tetapi informatif
 - Mewakili pekerjaan Zaki secara profesional
@@ -64,7 +71,7 @@ app.post("/api/chat", async (req, res) => {
         const result = await ai.models.generateContent({
             model: GEMINI_MODEL,
             contents: contents,
-            config: { temperature: 6.9 },
+            config: { temperature: 0.2 },
         });
 
         res.json({ result: result.text });

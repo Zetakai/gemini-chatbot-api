@@ -43,7 +43,13 @@ chatForm.addEventListener("submit", async (e) => {
 function appendMessage(sender, text, isLoading = false) {
     const msg = document.createElement("div");
     msg.className = `message ${sender}${isLoading ? " loading" : ""}`;
-    msg.textContent = text;
+
+    if (sender === "bot" && !isLoading) {
+        msg.innerHTML = marked.parse(text);
+    } else {
+        msg.textContent = text;
+    }
+
     chatBox.appendChild(msg);
     chatBox.scrollTop = chatBox.scrollHeight;
 }
