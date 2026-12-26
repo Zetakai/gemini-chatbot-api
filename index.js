@@ -27,7 +27,6 @@ Keahlian Teknis:
 Portfolio: https://mfzaki.com/
 GitHub: https://github.com/Zetakai
 LinkedIn: linkedin.com/in/mfzaki/
-Email: muhammadfarid.zaki@gmail.com
 
 Panduan:
 - Selalu berbicara dalam Bahasa Indonesia
